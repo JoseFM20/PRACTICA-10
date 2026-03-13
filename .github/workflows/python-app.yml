@@ -6,6 +6,7 @@ on:
 
 permissions:
     contents: read
+    packages: write # Permiso para escribir en Github Container
 
 jobs:
     test_and_build: 
