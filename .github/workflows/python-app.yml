@@ -37,9 +37,9 @@ jobs:
                 username: ${{ github.actor }}
                 password: ${{ secrets.GITHUB_TOKEN }}
 
-              # Construccion y push de la imagen Docker a GitHub Container
+                # Construccion y push de la imagen Docker a GitHub Container
             - name: Build and push
               uses: docker/build-push-action@v6
               with:
                 push: true
-                tags: ghcr.io/${{ github.repository }}:latest
+                tags: ghcr.io/josefm20/practica-10:latest
